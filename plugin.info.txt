@@ -1,0 +1,7 @@
+base   multimage
+author Rüdiger Kessel
+email  ruediger.kessel@gmail.com
+date   2026-01-16
+name   Multimage plugin
+desc   Show multiple stacked images
+url    https://www.dokuwiki.org/plugin:multimage

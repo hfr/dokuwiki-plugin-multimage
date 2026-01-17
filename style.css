@@ -1,0 +1,19 @@
+.images{
+  display: grid;
+  place-items: normal;
+  grid-template-areas: "images-div";
+  position: relative;
+}
+
+.images_ontop {
+  display: grid;
+  grid-area: images-div;
+}
+
+.images_image {
+object-fit: cover;
+}
+
+.images_ontop_image {
+}
+
